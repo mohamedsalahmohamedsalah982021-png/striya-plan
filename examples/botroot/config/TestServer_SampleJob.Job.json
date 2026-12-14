@@ -1,0 +1,17 @@
+{
+  "Loop": {
+    "DontWalkAround": true,
+    "Script": {
+      "Grind-Job.txt": {
+        "Enabled": true,
+        "Path": "Grind-Job.txt"
+      }
+    }
+  },
+  "Training Area": {
+    "Radius": 35
+  },
+  "Town": {
+    "ContinueTownScripts": true
+  }
+}

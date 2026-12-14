@@ -1,0 +1,2 @@
+// sample Job town script (synthetic)
+walk 120 120

@@ -1,0 +1,2 @@
+// sample N town script (synthetic)
+walk 100 100

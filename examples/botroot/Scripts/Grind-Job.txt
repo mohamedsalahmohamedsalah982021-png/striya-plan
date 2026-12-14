@@ -1,0 +1,2 @@
+// sample grind script for the Job profile (synthetic)
+walk 400 400

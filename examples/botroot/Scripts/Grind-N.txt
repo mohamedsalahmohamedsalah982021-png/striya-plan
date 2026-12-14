@@ -1,0 +1,2 @@
+// sample grind script for the N profile (synthetic)
+walk 300 300

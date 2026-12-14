@@ -1,0 +1,2 @@
+// sample lamp script 111-1 (synthetic)
+walk 310 310
